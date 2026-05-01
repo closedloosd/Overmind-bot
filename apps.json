@@ -1,0 +1,36 @@
+{
+  "apps": [
+    {
+      "id": "steamfarm",
+      "name": "Steam Farm Hours",
+      "description": "Приложение для фарма игровых часов в Steam. Поддерживает одновременный фарм нескольких игр.",
+      "version": "1.0.0",
+      "file": "files/steamfarm.apk",
+      "icon": "🎮"
+    },
+    {
+      "id": "discord_quest",
+      "name": "Discord Quest Completer",
+      "description": "Автоматическое выполнение квестов в Discord. Экономит время на ежедневных заданиях.",
+      "version": "1.0.0",
+      "file": "files/discord_quest.exe",
+      "icon": "🎯"
+    },
+    {
+      "id": "shahedometr",
+      "name": "Shahedometr",
+      "description": "Инструмент для мониторинга и отслеживания.",
+      "version": "1.0.0",
+      "file": "files/shahedometr.exe",
+      "icon": "📡"
+    },
+    {
+      "id": "minecraft_bots",
+      "name": "Minecraft Botting Tools",
+      "description": "Набор инструментов для автоматизации в Minecraft. Боты для фарма ресурсов и автоматических действий.",
+      "version": "1.0.0",
+      "file": "files/minecraft_bots.exe",
+      "icon": "⛏️"
+    }
+  ]
+}
